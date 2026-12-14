@@ -2,8 +2,6 @@
 
 A modern, responsive landing page for a blood donor platform built with **Next.js** and **Tailwind CSS**. The platform connects hospitals with nearby blood donors instantly, making the donation process faster and more efficient.
 
-![Lifeline Banner](https://via.placeholder.com/1200x400/D72638/FFFFFF?text=Lifeline+Blood+Donor+Platform)
-
 ## 🌟 Features
 
 ### Design & UI
